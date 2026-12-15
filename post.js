@@ -3,7 +3,7 @@
   {
     "category": "FreeFire News",
     "post_name": "FreeFire OB56 Update",
-    "post_image"https://cdn-www.bluestacks.com/bs-images/FF_OBU_ENG01.png",
+    "post_image"",
     "post": "OB55 Updatating 2026.12.16"
   },
     {
