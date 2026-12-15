@@ -2,9 +2,9 @@
 
   {
     "category": "FreeFire News",
-    "post_name": "FreeFire OB55 Update",
-    "post_image": "https://sdprodstorage.blob.core.windows.net/sd-cms-prod/cms-post/Free%20Fire%20OB55%20update%20new%20changes-1786102506379.webp",
-    "post": "OB55 Updated"
+    "post_name": "FreeFire OB56 Update",
+    "post_image"https://cdn-www.bluestacks.com/bs-images/FF_OBU_ENG01.png",
+    "post": "OB55 Updatating 2026.12.16"
   },
     {
     "category": "Panel Updates",
