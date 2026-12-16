@@ -4,7 +4,7 @@
     "category": "FreeFire News",
     "post_name": "FreeFire OB56 Update",
     "post_image": "https://cdn-www.bluestacks.com/bs-images/FF_OBU_ENG01.png",
-    "post": "OB55 Updatating 2026.12.16"
+    "post": "OB55 Updatated."
   },
     {
     "category": "Panel Updates",
@@ -40,14 +40,14 @@
     "category": "Panel Updates",
     "post_name": "Alert ⚠️",
    "post_image": "https://images-ext-1.discordapp.net/external/rRMA9wqFR2oY9r928M5M5BmZCv7KY_XWEaHjgLQV8m0/https/i.ibb.co/VWrxwcdm/standard.gif?width=400&height=160",
-    "post": "Internal Users FreeFire Apk : https://www.mediafire.com/file/cu08kr36ty0yqey/FREEFIRE_V7A_x_HeshaN_ModZ.xapk/file"
+    "post": "Internal Users FreeFire Apk : "
   }
 ,
     {
     "category": "Panel Updates",
     "post_name": "Alert ⚠️",
    "post_image": "https://images-ext-1.discordapp.net/external/rRMA9wqFR2oY9r928M5M5BmZCv7KY_XWEaHjgLQV8m0/https/i.ibb.co/VWrxwcdm/standard.gif?width=400&height=160",
-    "post": "Due to the Free Fire OB56 patch update tomorrow, the panel will be temporarily disabled for maintenance. The panel update will be completed tomorrow night at 11:00 PM. Thank you for your patience!"
+    "post": "Premium / Plus panel updated."
   }
   
 ]
